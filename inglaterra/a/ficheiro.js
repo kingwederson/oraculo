@@ -5,8 +5,8 @@ var equipe = [
         `Arsenal`,
         `http://oraculo.wederson.com/inglaterra/imagem/arsenal.png`,
         {
-            a:14/rodat,
-            d:7/rodat,
+            a:15/rodat,
+            d:9/rodat,
             rat:2308
         },
         1
@@ -145,8 +145,8 @@ var equipe = [
         `Manchester City`,
         `http://oraculo.wederson.com/inglaterra/imagem/mancity.png`,
         {
-            a:20/rodat,
-            d:13/rodat,
+            a:18/rodat,
+            d:14/rodat,
             rat:2308
         },
         13
