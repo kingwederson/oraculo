@@ -4,14 +4,14 @@ var equipe = [
     
     [`Athlético`,`https://oraculo.wederson.com/brasil/imagem/athletico.png`,
         {
-            a:18/rodat,
+            a:15/rodat,
             d:19/rodat,
             rat:1914
         },1],
     [`Atlético`,`https://oraculo.wederson.com/brasil/imagem/atletico.png`,
         {
-            a:10/rodat,
-            d:10/rodat,
+            a:9/rodat,
+            d:11/rodat,
             rat:1914
         },2],
     [`Bahia`,`https://oraculo.wederson.com/brasil/imagem/bahia.png`,
@@ -34,14 +34,14 @@ var equipe = [
         },5],
     [`Corinthians`,`https://oraculo.wederson.com/brasil/imagem/corinthians.png`,
         {
-            a:14/rodat,
-            d:16/rodat,
+            a:16/rodat,
+            d:15/rodat,
             rat:1914
         },6],
     [`Coritiba`,`https://oraculo.wederson.com/brasil/imagem/coritiba.png`,
         {
-            a:7/rodat,
-            d:17/rodat,
+            a:6/rodat,
+            d:16/rodat,
             rat:1914
         },7],
     [`Cruzeiro`,`https://oraculo.wederson.com/brasil/imagem/cruzeiro.png`,
@@ -58,26 +58,26 @@ var equipe = [
         },9],
     [`Fluminense`,`https://oraculo.wederson.com/brasil/imagem/fluminense.png`,
         {
-            a:17/rodat,
-            d:10/rodat,
+            a:16/rodat,
+            d:8/rodat,
             rat:1914
         },10],
     [`Grêmio`,`https://oraculo.wederson.com/brasil/imagem/gremio.png`,
         {
-            a:12/rodat,
+            a:11/rodat,
             d:12/rodat,
             rat:1914
         },11],
     [`Internacional`,`https://oraculo.wederson.com/brasil/imagem/internacional.png`,
         {
-            a:13/rodat,
-            d:15/rodat,
+            a:12/rodat,
+            d:14/rodat,
             rat:1914
         },12],
     [`Mirassol`,`https://oraculo.wederson.com/brasil/imagem/mirassol.png`,
         {
-            a:10/rodat,
-            d:9/rodat,
+            a:11/rodat,
+            d:7/rodat,
             rat:1914
         },13],
     [`Palmeiras`,`https://oraculo.wederson.com/brasil/imagem/palmeiras.png`,
@@ -88,8 +88,8 @@ var equipe = [
         },14],
     [`Red Bull`,`https://oraculo.wederson.com/brasil/imagem/redbull.png`,
         {
-            a:14/rodat,
-            d:12/rodat,
+            a:13/rodat,
+            d:11/rodat,
             rat:1914
         },15],
     [`Remo`,`https://oraculo.wederson.com/brasil/imagem/remo.png`,
@@ -100,8 +100,8 @@ var equipe = [
         },16],
     [`Santos`,`https://oraculo.wederson.com/brasil/imagem/santos.png`,
         {
-            a:12/rodat,
-            d:12/rodat,
+            a:13/rodat,
+            d:13/rodat,
             rat:1914
         },17],
     [`São Paulo`,`https://oraculo.wederson.com/brasil/imagem/saopaulo.png`,
@@ -112,14 +112,14 @@ var equipe = [
         },18],
     [`Vasco`,`https://oraculo.wederson.com/brasil/imagem/vasco.png`,
         {
-            a:18/rodat,
+            a:15/rodat,
             d:11/rodat,
             rat:1914
         },19],
     [`Vitória`,`https://oraculo.wederson.com/brasil/imagem/vitoria.png`,
         {
             a:17/rodat,
-            d:17/rodat,
+            d:18/rodat,
             rat:1914
         },20]
 ]
