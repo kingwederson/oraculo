@@ -10,15 +10,7 @@ function compara(alfa, omega){
             if(omega[7]==alfa[7]){
                 if(omega[8]==alfa[8]){
                     if(confrontodireto == 0){
-                        if(golqualificado == 0){
-                            //console.log('Desempate por sorteio:')
-                            //console.log(confronto(omega[27],alfa[27]))
-                            return Math.random()-0.5
-                        }else{
-                            //console.log('Desempate no gol qualificado:')
-                            //console.log(confronto(omega[27],alfa[27]))
-                            return golqualificado
-                        }
+                        return Math.random()-0.5
                     }else{
                         //console.log('Desempate no confronto direto:')
                         //console.log(confronto(omega[27],alfa[27]))

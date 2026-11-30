@@ -22,6 +22,6 @@ var tabelaRRinicial = [
        /*VIT*/[equipe[20][0],[1,1]/*CAP*/,[2,0]/*CAM*/,[0,2]/*BAH*/,[1,0]/*BOT*/,[4,0]/*CHA*/,[0,0]/*COR*/,[4,1]/*CTB*/,[1,3]/*CRU*/,[1,2]/*FLA*/,[0,3]/*FLU*/,[1,0]/*GRE*/,[2,0]/*INT*/,[1,0]/*MIR*/,[0,4]/*PAL*/,[2,1]/*RBB*/,[2,0]/*REM*/,[2,3]/*SAN*/,[2,0]/*SPA*/,[1,0]/*VAS*/,[,]/*VIT*/]
 ]
 
-//tabelaRRinicial[8][12] = [0,1]
-//tabelaRRinicial[11][13] = [1,0]
-//tabelaRRinicial[17][4] = [1,0]
+//tabelaRRinicial[8][12] = [0,1] //Cruzeiro vs Inter
+//tabelaRRinicial[11][13] = [1,0] //Grêmio vs Mirassol
+//tabelaRRinicial[17][4] = [1,0] //Santos vs Botafogo
