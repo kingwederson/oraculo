@@ -3,8 +3,6 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="http://oraculo.wederson.net.br/estilodetabela.css">
-    <link rel="stylesheet" href="regras.css">
     <title>Relatório</title>
 </head>
 <body>
@@ -12,17 +10,17 @@
     <table id="probabilidades">
         <thead>
             <caption>
-                <p>Resultados para <span id="numsimulacoes">100,000</span> simulações atualizadas para <span id="tempoutc">2025-08-10 14:02:19</span> BRT.</p>
+                <p>Resultados para <span id="numsimulacoes">100,000</span> simulações atualizadas para <span id="tempoutc">2025-08-10 14:02:19</span> UTC.</p>
             </caption>
             <tr>
                 <th colspan="3">#</th>
                 <th>Equipe</th>
                 <th>Média de<br>pontos</th>
                 <th>Campeão</th>
-                <th>1º&dash;5º+Copa</th>
-                <th>6º&dash;7º+Copa</th>
-                <th>8º&dash;13º+Copa</th>
-                <th>Rebaixamento<br>17º&dash;20º</th>
+                <th>Top 5</th>
+                <th>6<sup>th</sup>&mdash;7<sup>th</sup></th>
+                <th>8<sup>th</sup></th>
+                <th>Rebaixamento<br>18‐20</th>
                 <th class="posrep">#1</th>
                 <th class="posrep">#2</th>
                 <th class="posrep">#3</th>
@@ -49,7 +47,8 @@
         </tbody>
     </table>
     <link rel="stylesheet" href="../../estilodetabela.css">
-    <script id="ajustejs" src="../../ajuste.js"></script>
+    <script src="../../ajuste.js"></script>
+    <script src="../ficheiro.js"></script>
     <script src="ficheiro.js"></script>
     <script src="jogos.js"></script>
     <script src="regras.js"></script>
@@ -73,70 +72,70 @@
         var relatorio = [
             ["0"],
             [
-                copta[1][1],copta[1][2],/*pts*/0,/*cam*/0,/*lib*/0,/*prelib*/0,/*sula*/0,/*rel*/0,/*#1*/0,/*#2*/0,/*#3*/0,/*#4*/0,/*#5*/0,/*#6*/0,/*#7*/0,/*#8*/0,/*#9*/0,/*#10*/0,/*#11*/0,/*#12*/0,/*#13*/0,/*#14*/0,/*#15*/0,/*#16*/0,/*#17*/0,/*#18*/0,/*#19*/0,/*#20*/0
+                copta[1][1],copta[1][2],/*pts*/0,/*cam*/0,/*ucl*/0,/*uel*/0,/*ecl*/0,/*rel*/0,/*#1*/0,/*#2*/0,/*#3*/0,/*#4*/0,/*#5*/0,/*#6*/0,/*#7*/0,/*#8*/0,/*#9*/0,/*#10*/0,/*#11*/0,/*#12*/0,/*#13*/0,/*#14*/0,/*#15*/0,/*#16*/0,/*#17*/0,/*#18*/0,/*#19*/0,/*#20*/0
             ],
             [
-                copta[2][1],copta[2][2],/*pts*/0,/*cam*/0,/*lib*/0,/*prelib*/0,/*sula*/0,/*rel*/0,/*#1*/0,/*#2*/0,/*#3*/0,/*#4*/0,/*#5*/0,/*#6*/0,/*#7*/0,/*#8*/0,/*#9*/0,/*#10*/0,/*#11*/0,/*#12*/0,/*#13*/0,/*#14*/0,/*#15*/0,/*#16*/0,/*#17*/0,/*#18*/0,/*#19*/0,/*#20*/0
+                copta[2][1],copta[2][2],/*pts*/0,/*cam*/0,/*ucl*/0,/*uel*/0,/*ecl*/0,/*rel*/0,/*#1*/0,/*#2*/0,/*#3*/0,/*#4*/0,/*#5*/0,/*#6*/0,/*#7*/0,/*#8*/0,/*#9*/0,/*#10*/0,/*#11*/0,/*#12*/0,/*#13*/0,/*#14*/0,/*#15*/0,/*#16*/0,/*#17*/0,/*#18*/0,/*#19*/0,/*#20*/0
             ],
             [
-                copta[3][1],copta[3][2],/*pts*/0,/*cam*/0,/*lib*/0,/*prelib*/0,/*sula*/0,/*rel*/0,/*#1*/0,/*#2*/0,/*#3*/0,/*#4*/0,/*#5*/0,/*#6*/0,/*#7*/0,/*#8*/0,/*#9*/0,/*#10*/0,/*#11*/0,/*#12*/0,/*#13*/0,/*#14*/0,/*#15*/0,/*#16*/0,/*#17*/0,/*#18*/0,/*#19*/0,/*#20*/0
+                copta[3][1],copta[3][2],/*pts*/0,/*cam*/0,/*ucl*/0,/*uel*/0,/*ecl*/0,/*rel*/0,/*#1*/0,/*#2*/0,/*#3*/0,/*#4*/0,/*#5*/0,/*#6*/0,/*#7*/0,/*#8*/0,/*#9*/0,/*#10*/0,/*#11*/0,/*#12*/0,/*#13*/0,/*#14*/0,/*#15*/0,/*#16*/0,/*#17*/0,/*#18*/0,/*#19*/0,/*#20*/0
             ],
             [
-                copta[4][1],copta[4][2],/*pts*/0,/*cam*/0,/*lib*/0,/*prelib*/0,/*sula*/0,/*rel*/0,/*#1*/0,/*#2*/0,/*#3*/0,/*#4*/0,/*#5*/0,/*#6*/0,/*#7*/0,/*#8*/0,/*#9*/0,/*#10*/0,/*#11*/0,/*#12*/0,/*#13*/0,/*#14*/0,/*#15*/0,/*#16*/0,/*#17*/0,/*#18*/0,/*#19*/0,/*#20*/0
+                copta[4][1],copta[4][2],/*pts*/0,/*cam*/0,/*ucl*/0,/*uel*/0,/*ecl*/0,/*rel*/0,/*#1*/0,/*#2*/0,/*#3*/0,/*#4*/0,/*#5*/0,/*#6*/0,/*#7*/0,/*#8*/0,/*#9*/0,/*#10*/0,/*#11*/0,/*#12*/0,/*#13*/0,/*#14*/0,/*#15*/0,/*#16*/0,/*#17*/0,/*#18*/0,/*#19*/0,/*#20*/0
             ],
             [
-                copta[5][1],copta[5][2],/*pts*/0,/*cam*/0,/*lib*/0,/*prelib*/0,/*sula*/0,/*rel*/0,/*#1*/0,/*#2*/0,/*#3*/0,/*#4*/0,/*#5*/0,/*#6*/0,/*#7*/0,/*#8*/0,/*#9*/0,/*#10*/0,/*#11*/0,/*#12*/0,/*#13*/0,/*#14*/0,/*#15*/0,/*#16*/0,/*#17*/0,/*#18*/0,/*#19*/0,/*#20*/0
+                copta[5][1],copta[5][2],/*pts*/0,/*cam*/0,/*ucl*/0,/*uel*/0,/*ecl*/0,/*rel*/0,/*#1*/0,/*#2*/0,/*#3*/0,/*#4*/0,/*#5*/0,/*#6*/0,/*#7*/0,/*#8*/0,/*#9*/0,/*#10*/0,/*#11*/0,/*#12*/0,/*#13*/0,/*#14*/0,/*#15*/0,/*#16*/0,/*#17*/0,/*#18*/0,/*#19*/0,/*#20*/0
             ],
             [
-                copta[6][1],copta[6][2],/*pts*/0,/*cam*/0,/*lib*/0,/*prelib*/0,/*sula*/0,/*rel*/0,/*#1*/0,/*#2*/0,/*#3*/0,/*#4*/0,/*#5*/0,/*#6*/0,/*#7*/0,/*#8*/0,/*#9*/0,/*#10*/0,/*#11*/0,/*#12*/0,/*#13*/0,/*#14*/0,/*#15*/0,/*#16*/0,/*#17*/0,/*#18*/0,/*#19*/0,/*#20*/0
+                copta[6][1],copta[6][2],/*pts*/0,/*cam*/0,/*ucl*/0,/*uel*/0,/*ecl*/0,/*rel*/0,/*#1*/0,/*#2*/0,/*#3*/0,/*#4*/0,/*#5*/0,/*#6*/0,/*#7*/0,/*#8*/0,/*#9*/0,/*#10*/0,/*#11*/0,/*#12*/0,/*#13*/0,/*#14*/0,/*#15*/0,/*#16*/0,/*#17*/0,/*#18*/0,/*#19*/0,/*#20*/0
             ],
             [
-                copta[7][1],copta[7][2],/*pts*/0,/*cam*/0,/*lib*/0,/*prelib*/0,/*sula*/0,/*rel*/0,/*#1*/0,/*#2*/0,/*#3*/0,/*#4*/0,/*#5*/0,/*#6*/0,/*#7*/0,/*#8*/0,/*#9*/0,/*#10*/0,/*#11*/0,/*#12*/0,/*#13*/0,/*#14*/0,/*#15*/0,/*#16*/0,/*#17*/0,/*#18*/0,/*#19*/0,/*#20*/0
+                copta[7][1],copta[7][2],/*pts*/0,/*cam*/0,/*ucl*/0,/*uel*/0,/*ecl*/0,/*rel*/0,/*#1*/0,/*#2*/0,/*#3*/0,/*#4*/0,/*#5*/0,/*#6*/0,/*#7*/0,/*#8*/0,/*#9*/0,/*#10*/0,/*#11*/0,/*#12*/0,/*#13*/0,/*#14*/0,/*#15*/0,/*#16*/0,/*#17*/0,/*#18*/0,/*#19*/0,/*#20*/0
             ],
             [
-                copta[8][1],copta[8][2],/*pts*/0,/*cam*/0,/*lib*/0,/*prelib*/0,/*sula*/0,/*rel*/0,/*#1*/0,/*#2*/0,/*#3*/0,/*#4*/0,/*#5*/0,/*#6*/0,/*#7*/0,/*#8*/0,/*#9*/0,/*#10*/0,/*#11*/0,/*#12*/0,/*#13*/0,/*#14*/0,/*#15*/0,/*#16*/0,/*#17*/0,/*#18*/0,/*#19*/0,/*#20*/0
+                copta[8][1],copta[8][2],/*pts*/0,/*cam*/0,/*ucl*/0,/*uel*/0,/*ecl*/0,/*rel*/0,/*#1*/0,/*#2*/0,/*#3*/0,/*#4*/0,/*#5*/0,/*#6*/0,/*#7*/0,/*#8*/0,/*#9*/0,/*#10*/0,/*#11*/0,/*#12*/0,/*#13*/0,/*#14*/0,/*#15*/0,/*#16*/0,/*#17*/0,/*#18*/0,/*#19*/0,/*#20*/0
             ],
             [
-                copta[9][1],copta[9][2],/*pts*/0,/*cam*/0,/*lib*/0,/*prelib*/0,/*sula*/0,/*rel*/0,/*#1*/0,/*#2*/0,/*#3*/0,/*#4*/0,/*#5*/0,/*#6*/0,/*#7*/0,/*#8*/0,/*#9*/0,/*#10*/0,/*#11*/0,/*#12*/0,/*#13*/0,/*#14*/0,/*#15*/0,/*#16*/0,/*#17*/0,/*#18*/0,/*#19*/0,/*#20*/0
+                copta[9][1],copta[9][2],/*pts*/0,/*cam*/0,/*ucl*/0,/*uel*/0,/*ecl*/0,/*rel*/0,/*#1*/0,/*#2*/0,/*#3*/0,/*#4*/0,/*#5*/0,/*#6*/0,/*#7*/0,/*#8*/0,/*#9*/0,/*#10*/0,/*#11*/0,/*#12*/0,/*#13*/0,/*#14*/0,/*#15*/0,/*#16*/0,/*#17*/0,/*#18*/0,/*#19*/0,/*#20*/0
             ],
             [
-                copta[10][1],copta[10][2],/*pts*/0,/*cam*/0,/*lib*/0,/*prelib*/0,/*sula*/0,/*rel*/0,/*#1*/0,/*#2*/0,/*#3*/0,/*#4*/0,/*#5*/0,/*#6*/0,/*#7*/0,/*#8*/0,/*#9*/0,/*#10*/0,/*#11*/0,/*#12*/0,/*#13*/0,/*#14*/0,/*#15*/0,/*#16*/0,/*#17*/0,/*#18*/0,/*#19*/0,/*#20*/0
+                copta[10][1],copta[10][2],/*pts*/0,/*cam*/0,/*ucl*/0,/*uel*/0,/*ecl*/0,/*rel*/0,/*#1*/0,/*#2*/0,/*#3*/0,/*#4*/0,/*#5*/0,/*#6*/0,/*#7*/0,/*#8*/0,/*#9*/0,/*#10*/0,/*#11*/0,/*#12*/0,/*#13*/0,/*#14*/0,/*#15*/0,/*#16*/0,/*#17*/0,/*#18*/0,/*#19*/0,/*#20*/0
             ],
             [
-                copta[11][1],copta[11][2],/*pts*/0,/*cam*/0,/*lib*/0,/*prelib*/0,/*sula*/0,/*rel*/0,/*#1*/0,/*#2*/0,/*#3*/0,/*#4*/0,/*#5*/0,/*#6*/0,/*#7*/0,/*#8*/0,/*#9*/0,/*#10*/0,/*#11*/0,/*#12*/0,/*#13*/0,/*#14*/0,/*#15*/0,/*#16*/0,/*#17*/0,/*#18*/0,/*#19*/0,/*#20*/0
+                copta[11][1],copta[11][2],/*pts*/0,/*cam*/0,/*ucl*/0,/*uel*/0,/*ecl*/0,/*rel*/0,/*#1*/0,/*#2*/0,/*#3*/0,/*#4*/0,/*#5*/0,/*#6*/0,/*#7*/0,/*#8*/0,/*#9*/0,/*#10*/0,/*#11*/0,/*#12*/0,/*#13*/0,/*#14*/0,/*#15*/0,/*#16*/0,/*#17*/0,/*#18*/0,/*#19*/0,/*#20*/0
             ],
             [
-                copta[12][1],copta[12][2],/*pts*/0,/*cam*/0,/*lib*/0,/*prelib*/0,/*sula*/0,/*rel*/0,/*#1*/0,/*#2*/0,/*#3*/0,/*#4*/0,/*#5*/0,/*#6*/0,/*#7*/0,/*#8*/0,/*#9*/0,/*#10*/0,/*#11*/0,/*#12*/0,/*#13*/0,/*#14*/0,/*#15*/0,/*#16*/0,/*#17*/0,/*#18*/0,/*#19*/0,/*#20*/0
+                copta[12][1],copta[12][2],/*pts*/0,/*cam*/0,/*ucl*/0,/*uel*/0,/*ecl*/0,/*rel*/0,/*#1*/0,/*#2*/0,/*#3*/0,/*#4*/0,/*#5*/0,/*#6*/0,/*#7*/0,/*#8*/0,/*#9*/0,/*#10*/0,/*#11*/0,/*#12*/0,/*#13*/0,/*#14*/0,/*#15*/0,/*#16*/0,/*#17*/0,/*#18*/0,/*#19*/0,/*#20*/0
             ],
             [
-                copta[13][1],copta[13][2],/*pts*/0,/*cam*/0,/*lib*/0,/*prelib*/0,/*sula*/0,/*rel*/0,/*#1*/0,/*#2*/0,/*#3*/0,/*#4*/0,/*#5*/0,/*#6*/0,/*#7*/0,/*#8*/0,/*#9*/0,/*#10*/0,/*#11*/0,/*#12*/0,/*#13*/0,/*#14*/0,/*#15*/0,/*#16*/0,/*#17*/0,/*#18*/0,/*#19*/0,/*#20*/0
+                copta[13][1],copta[13][2],/*pts*/0,/*cam*/0,/*ucl*/0,/*uel*/0,/*ecl*/0,/*rel*/0,/*#1*/0,/*#2*/0,/*#3*/0,/*#4*/0,/*#5*/0,/*#6*/0,/*#7*/0,/*#8*/0,/*#9*/0,/*#10*/0,/*#11*/0,/*#12*/0,/*#13*/0,/*#14*/0,/*#15*/0,/*#16*/0,/*#17*/0,/*#18*/0,/*#19*/0,/*#20*/0
             ],
             [
-                copta[14][1],copta[14][2],/*pts*/0,/*cam*/0,/*lib*/0,/*prelib*/0,/*sula*/0,/*rel*/0,/*#1*/0,/*#2*/0,/*#3*/0,/*#4*/0,/*#5*/0,/*#6*/0,/*#7*/0,/*#8*/0,/*#9*/0,/*#10*/0,/*#11*/0,/*#12*/0,/*#13*/0,/*#14*/0,/*#15*/0,/*#16*/0,/*#17*/0,/*#18*/0,/*#19*/0,/*#20*/0
+                copta[14][1],copta[14][2],/*pts*/0,/*cam*/0,/*ucl*/0,/*uel*/0,/*ecl*/0,/*rel*/0,/*#1*/0,/*#2*/0,/*#3*/0,/*#4*/0,/*#5*/0,/*#6*/0,/*#7*/0,/*#8*/0,/*#9*/0,/*#10*/0,/*#11*/0,/*#12*/0,/*#13*/0,/*#14*/0,/*#15*/0,/*#16*/0,/*#17*/0,/*#18*/0,/*#19*/0,/*#20*/0
             ],
             [
-                copta[15][1],copta[15][2],/*pts*/0,/*cam*/0,/*lib*/0,/*prelib*/0,/*sula*/0,/*rel*/0,/*#1*/0,/*#2*/0,/*#3*/0,/*#4*/0,/*#5*/0,/*#6*/0,/*#7*/0,/*#8*/0,/*#9*/0,/*#10*/0,/*#11*/0,/*#12*/0,/*#13*/0,/*#14*/0,/*#15*/0,/*#16*/0,/*#17*/0,/*#18*/0,/*#19*/0,/*#20*/0
+                copta[15][1],copta[15][2],/*pts*/0,/*cam*/0,/*ucl*/0,/*uel*/0,/*ecl*/0,/*rel*/0,/*#1*/0,/*#2*/0,/*#3*/0,/*#4*/0,/*#5*/0,/*#6*/0,/*#7*/0,/*#8*/0,/*#9*/0,/*#10*/0,/*#11*/0,/*#12*/0,/*#13*/0,/*#14*/0,/*#15*/0,/*#16*/0,/*#17*/0,/*#18*/0,/*#19*/0,/*#20*/0
             ],
             [
-                copta[16][1],copta[16][2],/*pts*/0,/*cam*/0,/*lib*/0,/*prelib*/0,/*sula*/0,/*rel*/0,/*#1*/0,/*#2*/0,/*#3*/0,/*#4*/0,/*#5*/0,/*#6*/0,/*#7*/0,/*#8*/0,/*#9*/0,/*#10*/0,/*#11*/0,/*#12*/0,/*#13*/0,/*#14*/0,/*#15*/0,/*#16*/0,/*#17*/0,/*#18*/0,/*#19*/0,/*#20*/0
+                copta[16][1],copta[16][2],/*pts*/0,/*cam*/0,/*ucl*/0,/*uel*/0,/*ecl*/0,/*rel*/0,/*#1*/0,/*#2*/0,/*#3*/0,/*#4*/0,/*#5*/0,/*#6*/0,/*#7*/0,/*#8*/0,/*#9*/0,/*#10*/0,/*#11*/0,/*#12*/0,/*#13*/0,/*#14*/0,/*#15*/0,/*#16*/0,/*#17*/0,/*#18*/0,/*#19*/0,/*#20*/0
             ],
             [
-                copta[17][1],copta[17][2],/*pts*/0,/*cam*/0,/*lib*/0,/*prelib*/0,/*sula*/0,/*rel*/0,/*#1*/0,/*#2*/0,/*#3*/0,/*#4*/0,/*#5*/0,/*#6*/0,/*#7*/0,/*#8*/0,/*#9*/0,/*#10*/0,/*#11*/0,/*#12*/0,/*#13*/0,/*#14*/0,/*#15*/0,/*#16*/0,/*#17*/0,/*#18*/0,/*#19*/0,/*#20*/0
+                copta[17][1],copta[17][2],/*pts*/0,/*cam*/0,/*ucl*/0,/*uel*/0,/*ecl*/0,/*rel*/0,/*#1*/0,/*#2*/0,/*#3*/0,/*#4*/0,/*#5*/0,/*#6*/0,/*#7*/0,/*#8*/0,/*#9*/0,/*#10*/0,/*#11*/0,/*#12*/0,/*#13*/0,/*#14*/0,/*#15*/0,/*#16*/0,/*#17*/0,/*#18*/0,/*#19*/0,/*#20*/0
             ],
             [
-                copta[18][1],copta[18][2],/*pts*/0,/*cam*/0,/*lib*/0,/*prelib*/0,/*sula*/0,/*rel*/0,/*#1*/0,/*#2*/0,/*#3*/0,/*#4*/0,/*#5*/0,/*#6*/0,/*#7*/0,/*#8*/0,/*#9*/0,/*#10*/0,/*#11*/0,/*#12*/0,/*#13*/0,/*#14*/0,/*#15*/0,/*#16*/0,/*#17*/0,/*#18*/0,/*#19*/0,/*#20*/0
+                copta[18][1],copta[18][2],/*pts*/0,/*cam*/0,/*ucl*/0,/*uel*/0,/*ecl*/0,/*rel*/0,/*#1*/0,/*#2*/0,/*#3*/0,/*#4*/0,/*#5*/0,/*#6*/0,/*#7*/0,/*#8*/0,/*#9*/0,/*#10*/0,/*#11*/0,/*#12*/0,/*#13*/0,/*#14*/0,/*#15*/0,/*#16*/0,/*#17*/0,/*#18*/0,/*#19*/0,/*#20*/0
             ],
             [
-                copta[19][1],copta[19][2],/*pts*/0,/*cam*/0,/*lib*/0,/*prelib*/0,/*sula*/0,/*rel*/0,/*#1*/0,/*#2*/0,/*#3*/0,/*#4*/0,/*#5*/0,/*#6*/0,/*#7*/0,/*#8*/0,/*#9*/0,/*#10*/0,/*#11*/0,/*#12*/0,/*#13*/0,/*#14*/0,/*#15*/0,/*#16*/0,/*#17*/0,/*#18*/0,/*#19*/0,/*#20*/0
+                copta[19][1],copta[19][2],/*pts*/0,/*cam*/0,/*ucl*/0,/*uel*/0,/*ecl*/0,/*rel*/0,/*#1*/0,/*#2*/0,/*#3*/0,/*#4*/0,/*#5*/0,/*#6*/0,/*#7*/0,/*#8*/0,/*#9*/0,/*#10*/0,/*#11*/0,/*#12*/0,/*#13*/0,/*#14*/0,/*#15*/0,/*#16*/0,/*#17*/0,/*#18*/0,/*#19*/0,/*#20*/0
             ],
             [
-                copta[20][1],copta[20][2],/*pts*/0,/*cam*/0,/*lib*/0,/*prelib*/0,/*sula*/0,/*rel*/0,/*#1*/0,/*#2*/0,/*#3*/0,/*#4*/0,/*#5*/0,/*#6*/0,/*#7*/0,/*#8*/0,/*#9*/0,/*#10*/0,/*#11*/0,/*#12*/0,/*#13*/0,/*#14*/0,/*#15*/0,/*#16*/0,/*#17*/0,/*#18*/0,/*#19*/0,/*#20*/0
+                copta[20][1],copta[20][2],/*pts*/0,/*cam*/0,/*ucl*/0,/*uel*/0,/*ecl*/0,/*rel*/0,/*#1*/0,/*#2*/0,/*#3*/0,/*#4*/0,/*#5*/0,/*#6*/0,/*#7*/0,/*#8*/0,/*#9*/0,/*#10*/0,/*#11*/0,/*#12*/0,/*#13*/0,/*#14*/0,/*#15*/0,/*#16*/0,/*#17*/0,/*#18*/0,/*#19*/0,/*#20*/0
             ]
         ]
         console.log(`0 simulação`)
         for(let p=0;p<repeticoes;p++){
-            if(p%10000==9999){
-                console.log(`${(p+1).toLocaleString('en-us')} simulações`)
+            if(p%1000==999){
+                //console.log(`${(p+1).toLocaleString('en-us')} simulações`)
             }
             tabelaRR = JSON.parse(JSON.stringify(tabelaRRinicial));listagem = JSON.parse(JSON.stringify(listagem0));simular();lerlistagem();listagem.sort(compara);arrumaposicao();var copta = JSON.parse(JSON.stringify(listagem));copta.sort(alfabetica);
             for(let n=1;n<equipe.length;n++){// Encontre o índice correto do clube em relatorio
@@ -154,18 +153,18 @@
         for(let n=1;n<equipe.length;n++){
 
             relatorio[n][3] = relatorio[n][8]
-            relatorio[n][4] = relatorio[n][8]+relatorio[n][9]+relatorio[n][10]+relatorio[n][11]+relatorio[n][12]+relatorio[n][13]*0.74273
-            relatorio[n][5] = 0.25727*relatorio[n][13]+relatorio[n][14]+relatorio[n][15]*0.74273
-            relatorio[n][6] = 0.25727*relatorio[n][15]+relatorio[n][16]+relatorio[n][17]+relatorio[n][18]+relatorio[n][19]+relatorio[n][20]+relatorio[n][21]*0.74273
-            relatorio[n][7] = relatorio[n][24]+relatorio[n][25]+relatorio[n][26]+relatorio[n][27]
+            relatorio[n][4] = relatorio[n][8]+relatorio[n][9]+relatorio[n][10]+relatorio[n][11]+relatorio[n][12]
+            relatorio[n][5] = relatorio[n][13]+relatorio[n][14]
+            relatorio[n][6] = relatorio[n][15]
+            relatorio[n][7] = relatorio[n][25]+relatorio[n][26]+relatorio[n][27]
 
             for(let u=1;u<equipe.length;u++){
-                document.querySelector(`table#probabilidades tbody tr:nth-child(${n}) td:nth-child(${u+10})`).innerHTML = `${Math.trunc(100*(relatorio[n][u+7]/repeticoes))}<span class="precisao">.${((100*(relatorio[n][u+7]/repeticoes))%1).toFixed(4).slice(-3).toString()}</span>%`
+                document.querySelector(`table#probabilidades tbody tr:nth-child(${n}) td:nth-child(${u+10})`).innerHTML = `${Math.trunc(100*(relatorio[n][u+7]/repeticoes))}<span class="precisao">.${((100*(relatorio[n][u+7]/repeticoes))%1).toFixed(3).slice(-3).toString()}</span>%`
             }
 
             document.querySelector(`table#probabilidades tbody tr:nth-child(${n}) td:nth-child(3) img`).src = `${relatorio[n][0]}`
             document.querySelector(`table#probabilidades tbody tr:nth-child(${n}) td:nth-child(4)`).innerHTML = `${relatorio[n][1].toLocaleString('en-us')}`;
-            document.querySelector(`table#probabilidades tbody tr:nth-child(${n}) td:nth-child(5)`).innerHTML = `<span class="resumo">${(relatorio[n][2]/repeticoes).toFixed(2).toLocaleString('en-us')}</span><span class="precisao">${(relatorio[n][2]/repeticoes).toFixed(5).toLocaleString('en-us')}</span>`;
+            document.querySelector(`table#probabilidades tbody tr:nth-child(${n}) td:nth-child(5)`).innerHTML = `<span class="resumo">${(relatorio[n][2] / repeticoes).toFixed(2).toLocaleString('en-us')}</span><span class="precisao">${(relatorio[n][2] / repeticoes).toFixed(5)}</span>`;
 
             document.querySelector(`table#probabilidades tbody tr:nth-child(${n}) td:nth-child(6)`).innerHTML = `${(relatorio[n][3]/repeticoes)>0.99999 ? '✓' : ''}${(relatorio[n][3]/repeticoes) < 0.00001 ? '✘' : ''} <span class="resumo">${(100 * (relatorio[n][3] / repeticoes)).toFixed(1).toLocaleString('en-us')}</span><span class="precisao">${(100 * (relatorio[n][3] / repeticoes)).toFixed(3)}</span>%`
             document.querySelector(`table#probabilidades tbody tr:nth-child(${n}) td:nth-child(7)`).innerHTML = `${(relatorio[n][4]/repeticoes)>0.99999 ? '✓' : ''}${(relatorio[n][4]/repeticoes) < 0.00001 ? '✘' : ''} <span class="resumo">${(100 * (relatorio[n][4] / repeticoes)).toFixed(1).toLocaleString('en-us')}</span><span class="precisao">${(100 * (relatorio[n][4] / repeticoes)).toFixed(3)}</span>%`
@@ -203,12 +202,12 @@
     </script>
     <script>
         function formatarData(data) {
-            const ano = data.getFullYear();
-            const mes = String(data.getMonth() + 1).padStart(2, '0');
-            const dia = String(data.getDate()).padStart(2, '0');
-            const hora = String(data.getHours()).padStart(2, '0');
-            const minuto = String(data.getMinutes()).padStart(2, '0');
-            const segundo = String(data.getSeconds()).padStart(2, '0');
+            const ano = data.getUTCFullYear();
+            const mes = String(data.getUTCMonth() + 1).padStart(2, '0');
+            const dia = String(data.getUTCDate()).padStart(2, '0');
+            const hora = String(data.getUTCHours()).padStart(2, '0');
+            const minuto = String(data.getUTCMinutes()).padStart(2, '0');
+            const segundo = String(data.getUTCSeconds()).padStart(2, '0');
 
             return `${ano}-${mes}-${dia} ${hora}:${minuto}:${segundo}`;
         }
