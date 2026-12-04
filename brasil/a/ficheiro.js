@@ -1,204 +1,125 @@
-var rodat = 10
+var rodat = 38
 var equipe = [
-    [`Premier League`,`http://oraculo.wederson.com/inglaterra/imagem/eng1.png`,,0],// 0
-    [
-        `Arsenal`,
-        `http://oraculo.wederson.com/inglaterra/imagem/arsenal.png`,
+    [`Brasileirão Série A`,`https://oraculo.wederson.com/brasil/imagem/div1.png`,,0],
+    
+    [`Athlético`,`https://oraculo.wederson.com/brasil/imagem/athletico.png`,
         {
-            a:14/rodat,
-            d:9/rodat,
-            rat:2308
-        },
-        1
-    ], // 1
-    [
-        `Aston Villa`,
-        `http://oraculo.wederson.com/inglaterra/imagem/astonvilla.png`,
+            a:1.50,
+            d:1.34,
+            rat:1914
+        },1],
+    [`Atlético`,`https://oraculo.wederson.com/brasil/imagem/atletico.png`,
         {
-            a:18/rodat,
-            d:15/rodat,
-            rat:2308
-        },
-        2
-    ],// 2
-    [
-        `Bournemouth`,
-        `http://oraculo.wederson.com/inglaterra/imagem/bournemouth.png`,
+            a:1.21,
+            d:1.18,
+            rat:1914
+        },2],
+    [`Bahia`,`https://oraculo.wederson.com/brasil/imagem/bahia.png`,
         {
-            a:16/rodat,
-            d:10/rodat,
-            rat:2308
-        },
-        3
-    ],// 3
-    [
-        `Brentford`,
-        `http://oraculo.wederson.com/inglaterra/imagem/brentford.png`,
+            a:1.42,
+            d:1.26,
+            rat:1914
+        },3],
+    [`Botafogo`,`https://oraculo.wederson.com/brasil/imagem/botafogo.png`,
         {
-            a:20/rodat,
-            d:10/rodat,
-            rat:2308
-        },
-        4
-    ],// 4
-    [
-        `Brighton`,
-        `http://oraculo.wederson.com/inglaterra/imagem/brighton.png`,
+            a:1.26,
+            d:1.68,
+            rat:1914
+        },4],
+    [`Chapecoense`,`https://oraculo.wederson.com/brasil/imagem/chapecoense.png`,
         {
-            a:18/rodat,
-            d:5/rodat,
-            rat:2308
-        },
-        5
-    ],// 6
-    [
-        `Chelsea`,
-        `http://oraculo.wederson.com/inglaterra/imagem/chelsea.png`,
+            a:0.97,
+            d:1.95,
+            rat:1776
+        },5],
+    [`Corinthians`,`https://oraculo.wederson.com/brasil/imagem/corinthians.png`,
         {
-            a:16/rodat,
-            d:17/rodat,
-            rat:2308
-        },
-        7
-    ],// 5
-    [
-        `Coventry City`,
-        `http://oraculo.wederson.com/inglaterra/imagem/coventry.png`,
+            a:1.24,
+            d:1.16,
+            rat:1914
+        },6],
+    [`Coritiba`,`https://oraculo.wederson.com/brasil/imagem/coritiba.png`,
         {
-            a:15/rodat,
-            d:19/rodat,
-            rat:2026
-        },
-        6
-    ],// 7
-    [
-        `Crystal Palace`,
-        `http://oraculo.wederson.com/inglaterra/imagem/crystal.png`,
+            a:1.16,
+            d:1.18,
+            rat:1914
+        },7],
+    [`Cruzeiro`,`https://oraculo.wederson.com/brasil/imagem/cruzeiro.png`,
         {
-            a:11/rodat,
-            d:24/rodat,
-            rat:2308
-        },
-        8
-    ],// 8
-    [
-        `Everton`,
-        `http://oraculo.wederson.com/inglaterra/imagem/everton.png`,
+            a:1.66,
+            d:1.37,
+            rat:1914
+        },8],
+    [`Flamengo`,`https://oraculo.wederson.com/brasil/imagem/flamengo.png`,
         {
-            a:9/rodat,
-            d:14/rodat,
-            rat:2308
-        },
-        9
-    ],// 9
-    [
-        `Fulham`,
-        `http://oraculo.wederson.com/inglaterra/imagem/fulham.png`,
+            a:2.00,
+            d:0.87,
+            rat:1914
+        },9],
+    [`Fluminense`,`https://oraculo.wederson.com/brasil/imagem/fluminense.png`,
         {
-            a:10/rodat,
-            d:11/rodat,
-            rat:2308
-        },
-        10
-    ],// 5
-    [
-        `Hull City`,
-        `http://oraculo.wederson.com/inglaterra/imagem/hull.png`,
+            a:1.53,
+            d:1.18,
+            rat:1914
+        },10],
+    [`Grêmio`,`https://oraculo.wederson.com/brasil/imagem/gremio.png`,
         {
-            a:14/rodat,
-            d:14/rodat,
-            rat:2026
-        },
-        6
-    ],// 5
-    [
-        `Ipswich Town`,
-        `http://oraculo.wederson.com/inglaterra/imagem/ipswich.png`,
+            a:1.11,
+            d:1.34,
+            rat:1914
+        },11],
+    [`Internacional`,`https://oraculo.wederson.com/brasil/imagem/internacional.png`,
         {
-            a:13/rodat,
-            d:18/rodat,
-            rat:2026
-        },
-        6
-    ],// 10
-    [
-        `Leeds United`,
-        `http://oraculo.wederson.com/inglaterra/imagem/leeds.png`,
+            a:1.16,
+            d:1.37,
+            rat:1914
+        },12],
+    [`Mirassol`,`https://oraculo.wederson.com/brasil/imagem/mirassol.png`,
         {
-            a:14/rodat,
-            d:9/rodat,
-            rat:2026
-        },
-        11
-    ],// 11
-    [
-        `Liverpool`,
-        `http://oraculo.wederson.com/inglaterra/imagem/liverpool.png`,
+            a:1.11,
+            d:1.34,
+            rat:1914
+        },13],
+    [`Palmeiras`,`https://oraculo.wederson.com/brasil/imagem/palmeiras.png`,
         {
-            a:15/rodat,
-            d:8/rodat,
-            rat:2308
-        },
-        12
-    ],// 12
-    [
-        `Manchester City`,
-        `http://oraculo.wederson.com/inglaterra/imagem/mancity.png`,
+            a:1.71,
+            d:0.79,
+            rat:1914
+        },14],
+    [`Red Bull`,`https://oraculo.wederson.com/brasil/imagem/redbull.png`,
         {
-            a:19/rodat,
-            d:14/rodat,
-            rat:2308
-        },
-        13
-    ],// 13
-    [
-        `Manchester United`,
-        `http://oraculo.wederson.com/inglaterra/imagem/manunited.png`,
+            a:1.26,
+            d:1.13,
+            rat:1914
+        },15],
+    [`Remo`,`https://oraculo.wederson.com/brasil/imagem/remo.png`,
         {
-            a:8/rodat,
-            d:23/rodat,
-            rat:2308
-        },
-        14
-    ],// 14
-    [
-        `Newcastle`,
-        `http://oraculo.wederson.com/inglaterra/imagem/newcastle.png`,
+            a:1.11,
+            d:1.76,
+            rat:1776
+        },16],
+    [`Santos`,`https://oraculo.wederson.com/brasil/imagem/santos.png`,
         {
-            a:12/rodat,
-            d:15/rodat,
-            rat:2308
-        },
-        15
-    ],// 15
-    [
-        `Nottingham`,
-        `http://oraculo.wederson.com/inglaterra/imagem/nottingham.png`,
+            a:1.53,
+            d:1.39,
+            rat:1914
+        },17],
+    [`São Paulo`,`https://oraculo.wederson.com/brasil/imagem/saopaulo.png`,
         {
-            a:11/rodat,
-            d:15/rodat,
-            rat:2308
-        },
-        16
-    ],// 16
-    [
-        `Sunderland`,
-        `http://oraculo.wederson.com/inglaterra/imagem/sunderland.png`,
+            a:1.16,
+            d:1.13,
+            rat:1914
+        },18],
+    [`Vasco`,`https://oraculo.wederson.com/brasil/imagem/vasco.png`,
         {
-            a:6/rodat,
-            d:18/rodat,
-            rat:2026
-        },
-        17
-    ],// 17
-    [
-        `Tottenham`,
-        `http://oraculo.wederson.com/inglaterra/imagem/tottenham.png`,
+            a:1.37,
+            d:1.37,
+            rat:1914
+        },19],
+    [`Vitória`,`https://oraculo.wederson.com/brasil/imagem/vitoria.png`,
         {
-            a:14/rodat,
-            d:6/rodat,
-            rat:2308
-        },
-        18
-    ]
+            a:1.16,
+            d:1.58,
+            rat:1914
+        },20]
 ]
