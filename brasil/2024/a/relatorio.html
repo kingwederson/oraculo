@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://oraculo.wederson.com/estilodetabela.css">
+    <link rel="stylesheet" href="regras.css">
+    <title>Relatório</title>
+</head>
+<body>
+
+    <table id="probabilidades">
+        <thead>
+            <caption>
+                <p>Resultados para <span id="numsimulacoes">100,000</span> simulações atualizadas para <span id="tempoutc">2025-08-10 14:02:19</span> BRT.</p>
+            </caption>
+            <tr>
+                <th colspan="3">#</th>
+                <th>Equipe</th>
+                <th>Média de<br>pontos</th>
+                <th>Campeão</th>
+                <th>1º&dash;4º</th>
+                <th>5º&dash;6º</th>
+                <th>7º&dash;12º</th>
+                <th>Rebaix.<br>17º&dash;20º</th>
+                <th class="posrep">#1</th>
+                <th class="posrep">#2</th>
+                <th class="posrep">#3</th>
+                <th class="posrep">#4</th>
+                <th class="posrep">#5</th>
+                <th class="posrep">#6</th>
+                <th class="posrep">#7</th>
+                <th class="posrep">#8</th>
+                <th class="posrep">#9</th>
+                <th class="posrep">#10</th>
+                <th class="posrep">#11</th>
+                <th class="posrep">#12</th>
+                <th class="posrep">#13</th>
+                <th class="posrep">#14</th>
+                <th class="posrep">#15</th>
+                <th class="posrep">#16</th>
+                <th class="posrep">#17</th>
+                <th class="posrep">#18</th>
+                <th class="posrep">#19</th>
+                <th class="posrep">#20</th>
+            </tr>
+        </thead>
+        <tbody id="ligaprobabilidades">
+        </tbody>
+    </table>
+    <link rel="stylesheet" href="../../../estilodetabela.css">
+    <script id="ajustejs" src="../../../ajuste.js"></script>
+    <script src="ficheiro.js"></script>
+    <script src="jogos.js"></script>
+    <script src="regras.js"></script>
+    <script src="../../../fazerprobabilidades.js"></script>
+    <script src="../../../classificador.js"></script>
+    <script src="../../../poisson.js"></script>
+    <script src="../../../simulador.js"></script>
+    <script>
+        //criarRR()
+        var repeticoes = 100000
+        var tabelaRR = JSON.parse(JSON.stringify(tabelaRRinicial))
+        var listagem = JSON.parse(JSON.stringify(listagem0))
+        fazerprobabilidades()
+        simular()
+        lerlistagem()
+        listagem.sort(compara)
+        arrumaposicao()
+        var copta = JSON.parse(JSON.stringify(listagem))
+        copta.sort(alfabetica)
+        //inserirdados()
+        var relatorio = [["0"]]
+        for (let i = 1; i < equipe.length; i++) {
+            relatorio.push([
+                copta[i].clubeid.escudo,
+                copta[i].clubeid.nome,
+                0,
+                Array(5).fill(0),
+                Array(equipe.length).fill(0)
+            ])
+        }
+        console.log(`0 simulação`)
+        for(let p=0;p<repeticoes;p++){
+            if(p%10000==9999){
+                console.log(`${(p+1).toLocaleString('en-us')} simulações`)
+            }
+            tabelaRR = JSON.parse(JSON.stringify(tabelaRRinicial));listagem = JSON.parse(JSON.stringify(listagem0));simular();lerlistagem();listagem.sort(compara);arrumaposicao();var copta = JSON.parse(JSON.stringify(listagem));copta.sort(alfabetica);
+            for(let n=1;n<equipe.length;n++){// Encontre o índice correto do clube em relatorio
+
+                let idx = relatorio.findIndex(function(r) {
+                    return r[1] === copta[n].clubeid.nome;
+                });
+                if (idx === -1) continue;  // Essa linha não é necessária, mas é uma boa prática para evitar erros
+                relatorio[idx][2] += copta[n].geral.pontos;
+                relatorio[idx][4][copta[n].clubeid.posicao - 1] += 1;
+            }
+            document.querySelector(`#numsimulacoes`).innerText = `${(p+1).toLocaleString('en-us')}`
+        }
+        relatorio.sort((alfa, omega) => {
+            if (alfa.length === 1) return -1
+            if (omega.length === 1) return 1
+            return omega[4][0] - alfa[4][0]
+        })
+        for(let n=1;n<equipe.length;n++){ // O vetor de posições guarda os resultados do 1º ao nº lugar.
+            const posicoes = relatorio[n][4] // Resume essas posições nas faixas exibidas na tabela.
+            const faixas = relatorio[n][3]
+            faixas[0] = posicoes[0] // Campeão
+            faixas[1] = posicoes.slice(0, 4).reduce((total, quantidade) => total + quantidade, 0) // 1º ao 4º
+            faixas[2] = posicoes.slice(4, 6).reduce((total, quantidade) => total + quantidade, 0) // 5º ao 6º
+            faixas[3] = posicoes.slice(6, 12).reduce((total, quantidade) => total + quantidade, 0) // 7º ao 12º
+            faixas[4] = posicoes.slice(16, 20).reduce((total, quantidade) => total + quantidade, 0) // 17º ao 20º
+
+            // Mostra a frequência de cada colocação, da 1ª à 20ª.
+            for(let u=0;u<20;u++){
+                const quantidade = posicoes[u]
+                document.querySelector(`table#probabilidades tbody tr:nth-child(${n}) td:nth-child(${u+11})`).innerHTML = `${Math.trunc(100*(quantidade/repeticoes))}<span class="precisao">.${((100*(quantidade/repeticoes))%1).toFixed(4).slice(-3).toString()}</span>%`
+            }
+
+            document.querySelector(`table#probabilidades tbody tr:nth-child(${n}) td:nth-child(3) img`).src = `${relatorio[n][0]}`
+            document.querySelector(`table#probabilidades tbody tr:nth-child(${n}) td:nth-child(4)`).innerHTML = `${relatorio[n][1].toLocaleString('en-us')}`;
+            document.querySelector(`table#probabilidades tbody tr:nth-child(${n}) td:nth-child(5)`).innerHTML = `<span class="resumo">${(relatorio[n][2]/repeticoes).toFixed(2).toLocaleString('en-us')}</span><span class="precisao">${(relatorio[n][2]/repeticoes).toFixed(5).toLocaleString('en-us')}</span>`;
+
+            const coresFaixas = ['255, 255, 0', '64, 64, 255', '255, 140, 0', '0, 128, 0', '255, 64, 64']
+            // Mostra cada faixa como percentual e usa sua probabilidade para definir a cor.
+            for (let faixa = 0; faixa < faixas.length; faixa++) {
+                const proporcao = faixas[faixa] / repeticoes
+                const percentual = 100 * proporcao
+                const celula = document.querySelector(`table#probabilidades tbody tr:nth-child(${n}) td:nth-child(${faixa + 6})`)
+                celula.innerHTML = `${proporcao > 0.99999 ? '✓' : ''}${proporcao < 0.00001 ? '✘' : ''} <span class="resumo">${percentual.toFixed(1).toLocaleString('en-us')}</span><span class="precisao">${percentual.toFixed(3)}</span>%`
+                celula.style.backgroundColor = `rgba(${coresFaixas[faixa]}, ${proporcao.toFixed(3)})`
+            }
+        }
+    </script>
+    <script>
+        function formatarData(data) {
+            const ano = data.getFullYear();
+            const mes = String(data.getMonth() + 1).padStart(2, '0');
+            const dia = String(data.getDate()).padStart(2, '0');
+            const hora = String(data.getHours()).padStart(2, '0');
+            const minuto = String(data.getMinutes()).padStart(2, '0');
+            const segundo = String(data.getSeconds()).padStart(2, '0');
+
+            return `${ano}-${mes}-${dia} ${hora}:${minuto}:${segundo}`;
+        }
+
+        const agora = new Date(); // cria um objeto Date atual
+        const dataFormatada = formatarData(agora);
+
+        document.getElementById('tempoutc').innerText = dataFormatada;
+        console.log(dataFormatada);
+    </script>
+</body>
+</html>
