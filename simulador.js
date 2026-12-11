@@ -1,26 +1,32 @@
 var ncomp = equipe.length-1
 var fatorcasa = 1.05
+// Usa os mesmos índices de tabelaRR; cada confronto armazena [média casa, média fora].
+var mediasRR = equipe.map((mandante, l) => equipe.map((visitante, m) => {
+    if (l === 0) return visitante[0]
+    if (m === 0) return mandante[0]
+    if (l === m) return 'nn'
+
+    const fatorAtaque = e((equipe[l][2].rat-equipe[m][2].rat)/400)
+    const fatorDefesa = e((equipe[m][2].rat/equipe[l][2].rat)/400)
+    const mediaCasa = fatorAtaque*(equipe[l][2].a+equipe[m][2].d)/2
+    const mediaFora = fatorDefesa*(equipe[m][2].a+equipe[l][2].d)/2
+
+    return [mediaCasa*fatorcasa, mediaFora/fatorcasa]
+}))
 
 function simular(){
-    var rtl = [,];
     for(let l=1; l<ncomp+1;l++){
         for(let m=1; m<ncomp+1;m++){
-            rtl = [e((equipe[l][2].rat-equipe[m][2].rat)/400),e((equipe[m][2].rat/equipe[l][2].rat)/400)]
             if(l!=m && (tabelaRR[l][m][0] == null && tabelaRR[l][m][1] == null && tabelaRR[l][m] != 'nn')){
-                casa = rtl[0]*(equipe[l][2].a+equipe[m][2].d)/2
-                fora = rtl[1]*(equipe[m][2].a+equipe[l][2].d)/2
-                tabelaRR[l][m][0] = golmarcado(casa*fatorcasa)
-                tabelaRR[l][m][1] = golmarcado(fora/fatorcasa)
+                tabelaRR[l][m][0] = golmarcado(mediasRR[l][m][0])
+                tabelaRR[l][m][1] = golmarcado(mediasRR[l][m][1])
             }
         }
     }
 }
 
 function partida(mandante,visitante){
-            rtl = [e((equipe[mandante][2].rat-equipe[visitante][2].rat)/400),e((equipe[visitante][2].rat/equipe[mandante][2].rat)/400)]
-            casa = rtl[0]*(equipe[mandante][2].a+equipe[visitante][2].d)/2
-            fora = rtl[1]*(equipe[visitante][2].a+equipe[mandante][2].d)/2
-    return `${equipe[mandante][0]} ${golmarcado(casa*fatorcasa)}-${golmarcado(fora/fatorcasa)} ${equipe[visitante][0]}`
+    return `${equipe[mandante][0]} ${golmarcado(mediasRR[mandante][visitante][0])}-${golmarcado(mediasRR[mandante][visitante][1])} ${equipe[visitante][0]}`
 }
 
 var jpr //Jogos por rodada

@@ -1,0 +1,122 @@
+
+main {
+    padding: 16px;
+}
+
+.tabela-confrontos-scroll {
+    max-width: 100%;
+    overflow-x: auto;
+}
+
+#tabela-confrontos {
+    float: none;
+    width: max-content;
+}
+
+#tabela-confrontos th,
+#tabela-confrontos td {
+    border: 1px solid #aaa;
+    min-width: 30px;
+    padding: 6px;
+}
+
+#tabela-confrontos th:first-child {
+    left: 0;
+    min-width: 150px;
+    position: sticky;
+    text-align: left;
+    z-index: 1;
+}
+
+#tabela-confrontos tbody th:first-child {
+    background-color: #f2f2f2;
+    border-right: 2px solid #888;
+    box-shadow: 2px 0 4px rgba(0, 0, 0, 0.12);
+}
+
+#tabela-confrontos thead th {
+    background: #f2f2f2;
+    text-align: center;
+    top: 0;
+    z-index: 2;
+}
+
+#tabela-confrontos thead th:first-child {
+    z-index: 3;
+}
+
+#tabela-confrontos thead img {
+    height: 24px;
+    object-fit: contain;
+    width: 24px;
+}
+
+#tabela-confrontos .mandante-vence {
+    background-color: #b7e4c7;
+}
+
+#tabela-confrontos .visitante-vence {
+    background-color: #f5b5b5;
+}
+
+#tabela-confrontos .empate {
+    background-color: #ffe599;
+}
+
+#tabela-confrontos .mesma-equipe {
+    background-color: #d1d1d1;
+}
+
+#tabela-confrontos .sem-placar {
+    color: #777;
+}
+
+#tabela-confrontos .destaque-linha,
+#tabela-confrontos .destaque-coluna {
+    background-color: #e4eaf2;
+}
+
+#tabela-confrontos .destaque-intersecao {
+    background-color: #cfdef2;
+    outline: 2px solid #64748b;
+    outline-offset: -2px;
+}
+
+#tabela-confrontos tbody th:first-child.destaque-linha,
+#tabela-confrontos tbody th:first-child.destaque-coluna {
+    background-color: #e4eaf2;
+}
+
+#tabela-confrontos tbody th:first-child.destaque-intersecao {
+    background-color: #cfdef2;
+}
+
+#tabela-confrontos .mandante-vence.destaque-linha,
+#tabela-confrontos .mandante-vence.destaque-coluna {
+    background-color: #82b38d;
+}
+
+#tabela-confrontos .mandante-vence.destaque-intersecao {
+    background-color: #6f9f7d;
+    outline-color: #576447;
+}
+
+#tabela-confrontos .empate.destaque-linha,
+#tabela-confrontos .empate.destaque-coluna {
+    background-color: #e8c85b;
+}
+
+#tabela-confrontos .empate.destaque-intersecao {
+    background-color: #d9af32;
+    outline-color: #7f6519;
+}
+
+#tabela-confrontos .visitante-vence.destaque-linha,
+#tabela-confrontos .visitante-vence.destaque-coluna {
+    background-color: #df8989;
+}
+
+#tabela-confrontos .visitante-vence.destaque-intersecao {
+    background-color: #cf6e6e;
+    outline-color: #755555;
+}
