@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html lang="en-us">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Oráculo | Premier League</title>
+    <link rel="stylesheet" href="https://oraculo.wederson.net.br/estilodetabela.css">
+    <script src="../../timestamp.js"></script>
+    <script src="../../ajuste.js"></script>
+    <script src="../../simulador.js"></script>
+    <script src="ficheiro.js?v=2026-05-05_215128"></script>
+    <script src="jogos.js?v=2026-05-05_215128"></script>
+    <script src="https://code.highcharts.com/highcharts.js"></script>
+    <link rel="stylesheet" href="regras.css">
+    <link rel="stylesheet" href="https://typeface.wederson.com/fonts.css">
+    <style>/*
+        table#probabilidades,object#classificacaoatual {
+        background: linear-gradient(rgba(255,255,255,0.85), rgba(255,255,255,0.85)), url('history-of-the-premier-league-banner-art.jpg') center / cover no-repeat;
+        background-color: #ffffff;
+        background-attachment: fixed;
+    }*/
+</style>
+    <script>
+        var tempo = parseInt(Number(new Date())/3600000);
+        document.getElementById("classificacaoatual").data = "std.html?v="+tempo.getTime();
+    </script>
+</head>
+<body>
+    <a href="../../index.html"><h1>Oráculo</h1></a>
+    <h2>Probabilidades para a edição 2025/2026 da Premier League</h2>
+
+    <table id="probabilidades">
+        <thead>
+            </thead><caption>
+                <p>Resultados para <span id="numsimulacoes">100,000</span> simulações atualizadas para <span id="tempoutc">2026-05-24 14:23:59</span> UTC.</p>
+            </caption>
+            <tbody><tr>
+                <th colspan="3">#</th>
+                <th>Equipe</th>
+                <th>Média de<br>pontos</th>
+                <th>Campeão</th>
+                <th>Champions<br>League<br>1‐5</th>
+                <th>Europa<br>League<br>6</th>
+                <th>Conference<br>League<br>7</th>
+                <th>Rebaixamento<br>18‐20</th>
+                <th class="posrep">#1</th>
+                <th class="posrep">#2</th>
+                <th class="posrep">#3</th>
+                <th class="posrep">#4</th>
+                <th class="posrep">#5</th>
+                <th class="posrep">#6</th>
+                <th class="posrep">#7</th>
+                <th class="posrep">#8</th>
+                <th class="posrep">#9</th>
+                <th class="posrep">#10</th>
+                <th class="posrep">#11</th>
+                <th class="posrep">#12</th>
+                <th class="posrep">#13</th>
+                <th class="posrep">#14</th>
+                <th class="posrep">#15</th>
+                <th class="posrep">#16</th>
+                <th class="posrep">#17</th>
+                <th class="posrep">#18</th>
+                <th class="posrep">#19</th>
+                <th class="posrep">#20</th>
+            </tr>
+        
+        </tbody><tbody id="ligaprobabilidades">
+        <tr>
+            <td class="quali"></td>
+            <td class="pos"></td>
+            <td class="escudo"><img src="http://oraculo.wederson.com/inglaterra/imagem/arsenal.png"></td>
+            <td class="timenome">Arsenal</td>
+            <td class="num pts"><span class="resumo">83.57</span><span class="precisao">83.56778</span></td>
+            <td class="num" style="background-color: rgb(255, 255, 0);">✓ <span class="resumo">100.0</span><span class="precisao">100.000</span>%</td>
+            <td class="num" style="background-color: rgb(64, 64, 255);">✓ <span class="resumo">100.0</span><span class="precisao">100.000</span>%</td>
+            <td class="num" style="background-color: rgba(255, 140, 0, 0);">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td>
+            <td class="num" style="background-color: rgba(0, 128, 0, 0);">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td>
+            <td class="num" style="background-color: rgba(255, 64, 64, 0);">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✓ <span class="resumo">100.0</span><span class="precisao">100.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td>
+        </tr><tr>
+            <td class="quali"></td>
+            <td class="pos"></td>
+            <td class="escudo"><img src="http://oraculo.wederson.com/inglaterra/imagem/mancity.png"></td>
+            <td class="timenome">Man City</td>
+            <td class="num pts"><span class="resumo">79.70</span><span class="precisao">79.70170</span></td>
+            <td class="num" style="background-color: rgba(255, 255, 0, 0);">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td>
+            <td class="num" style="background-color: rgb(64, 64, 255);">✓ <span class="resumo">100.0</span><span class="precisao">100.000</span>%</td>
+            <td class="num" style="background-color: rgba(255, 140, 0, 0);">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td>
+            <td class="num" style="background-color: rgba(0, 128, 0, 0);">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td>
+            <td class="num" style="background-color: rgba(255, 64, 64, 0);">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✓ <span class="resumo">100.0</span><span class="precisao">100.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td>
+        </tr><tr>
+            <td class="quali"></td>
+            <td class="pos"></td>
+            <td class="escudo"><img src="http://oraculo.wederson.com/inglaterra/imagem/manunited.png"></td>
+            <td class="timenome">Man United</td>
+            <td class="num pts"><span class="resumo">69.39</span><span class="precisao">69.39249</span></td>
+            <td class="num" style="background-color: rgba(255, 255, 0, 0);">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td>
+            <td class="num" style="background-color: rgb(64, 64, 255);">✓ <span class="resumo">100.0</span><span class="precisao">100.000</span>%</td>
+            <td class="num" style="background-color: rgba(255, 140, 0, 0);">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td>
+            <td class="num" style="background-color: rgba(0, 128, 0, 0);">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td>
+            <td class="num" style="background-color: rgba(255, 64, 64, 0);">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✓ <span class="resumo">100.0</span><span class="precisao">100.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td>
+        </tr><tr>
+            <td class="quali"></td>
+            <td class="pos"></td>
+            <td class="escudo"><img src="http://oraculo.wederson.com/inglaterra/imagem/astonvilla.png"></td>
+            <td class="timenome">Aston Villa</td>
+            <td class="num pts"><span class="resumo">63.06</span><span class="precisao">63.06072</span></td>
+            <td class="num" style="background-color: rgba(255, 255, 0, 0);">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td>
+            <td class="num" style="background-color: rgb(64, 64, 255);">✓ <span class="resumo">100.0</span><span class="precisao">100.000</span>%</td>
+            <td class="num" style="background-color: rgba(255, 140, 0, 0);">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td>
+            <td class="num" style="background-color: rgba(0, 128, 0, 0);">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td>
+            <td class="num" style="background-color: rgba(255, 64, 64, 0);">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep"> <span class="resumo">76.5</span><span class="precisao">76.480</span>%</td><td class="num posrep"> <span class="resumo">23.5</span><span class="precisao">23.520</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td>
+        </tr><tr>
+            <td class="quali"></td>
+            <td class="pos"></td>
+            <td class="escudo"><img src="http://oraculo.wederson.com/inglaterra/imagem/liverpool.png"></td>
+            <td class="timenome">Liverpool</td>
+            <td class="num pts"><span class="resumo">60.68</span><span class="precisao">60.67525</span></td>
+            <td class="num" style="background-color: rgba(255, 255, 0, 0);">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td>
+            <td class="num" style="background-color: rgba(64, 64, 255, 0.997);"> <span class="resumo">99.7</span><span class="precisao">99.742</span>%</td>
+            <td class="num" style="background-color: rgba(255, 140, 0, 0.003);"> <span class="resumo">0.3</span><span class="precisao">0.258</span>%</td>
+            <td class="num" style="background-color: rgba(0, 128, 0, 0);">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td>
+            <td class="num" style="background-color: rgba(255, 64, 64, 0);">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep"> <span class="resumo">23.5</span><span class="precisao">23.520</span>%</td><td class="num posrep"> <span class="resumo">76.2</span><span class="precisao">76.222</span>%</td><td class="num posrep"> <span class="resumo">0.3</span><span class="precisao">0.258</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td>
+        </tr><tr>
+            <td class="quali"></td>
+            <td class="pos"></td>
+            <td class="escudo"><img src="http://oraculo.wederson.com/inglaterra/imagem/bournemouth.png"></td>
+            <td class="timenome">Bournemouth</td>
+            <td class="num pts"><span class="resumo">57.36</span><span class="precisao">57.35970</span></td>
+            <td class="num" style="background-color: rgba(255, 255, 0, 0);">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td>
+            <td class="num" style="background-color: rgba(64, 64, 255, 0.003);"> <span class="resumo">0.3</span><span class="precisao">0.258</span>%</td>
+            <td class="num" style="background-color: rgba(255, 140, 0, 0.997);"> <span class="resumo">99.7</span><span class="precisao">99.742</span>%</td>
+            <td class="num" style="background-color: rgba(0, 128, 0, 0);">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td>
+            <td class="num" style="background-color: rgba(255, 64, 64, 0);">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep"> <span class="resumo">0.3</span><span class="precisao">0.258</span>%</td><td class="num posrep"> <span class="resumo">85.2</span><span class="precisao">85.229</span>%</td><td class="num posrep"> <span class="resumo">14.5</span><span class="precisao">14.513</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td>
+        </tr><tr>
+            <td class="quali"></td>
+            <td class="pos"></td>
+            <td class="escudo"><img src="http://oraculo.wederson.com/inglaterra/imagem/brighton.png"></td>
+            <td class="timenome">Brighton</td>
+            <td class="num pts"><span class="resumo">54.37</span><span class="precisao">54.36930</span></td>
+            <td class="num" style="background-color: rgba(255, 255, 0, 0);">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td>
+            <td class="num" style="background-color: rgba(64, 64, 255, 0);">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td>
+            <td class="num" style="background-color: rgba(255, 140, 0, 0.485);"> <span class="resumo">48.5</span><span class="precisao">48.458</span>%</td>
+            <td class="num" style="background-color: rgba(0, 128, 0, 0.38);"> <span class="resumo">38.0</span><span class="precisao">38.028</span>%</td>
+            <td class="num" style="background-color: rgba(255, 64, 64, 0);">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep"> <span class="resumo">14.5</span><span class="precisao">14.513</span>%</td><td class="num posrep"> <span class="resumo">33.9</span><span class="precisao">33.945</span>%</td><td class="num posrep"> <span class="resumo">38.0</span><span class="precisao">38.028</span>%</td><td class="num posrep"> <span class="resumo">13.5</span><span class="precisao">13.514</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td>
+        </tr><tr>
+            <td class="quali"></td>
+            <td class="pos"></td>
+            <td class="escudo"><img src="http://oraculo.wederson.com/inglaterra/imagem/chelsea.png"></td>
+            <td class="timenome">Chelsea</td>
+            <td class="num pts"><span class="resumo">54.01</span><span class="precisao">54.01122</span></td>
+            <td class="num" style="background-color: rgba(255, 255, 0, 0);">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td>
+            <td class="num" style="background-color: rgba(64, 64, 255, 0);">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td>
+            <td class="num" style="background-color: rgba(255, 140, 0, 0.4);"> <span class="resumo">39.9</span><span class="precisao">39.921</span>%</td>
+            <td class="num" style="background-color: rgba(0, 128, 0, 0.384);"> <span class="resumo">38.4</span><span class="precisao">38.393</span>%</td>
+            <td class="num" style="background-color: rgba(255, 64, 64, 0);">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep"> <span class="resumo">39.9</span><span class="precisao">39.921</span>%</td><td class="num posrep"> <span class="resumo">38.4</span><span class="precisao">38.393</span>%</td><td class="num posrep"> <span class="resumo">13.5</span><span class="precisao">13.451</span>%</td><td class="num posrep"> <span class="resumo">8.2</span><span class="precisao">8.214</span>%</td><td class="num posrep"> <span class="resumo">0.0</span><span class="precisao">0.021</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td>
+        </tr><tr>
+            <td class="quali"></td>
+            <td class="pos"></td>
+            <td class="escudo"><img src="http://oraculo.wederson.com/inglaterra/imagem/brentford.png"></td>
+            <td class="timenome">Brentford</td>
+            <td class="num pts"><span class="resumo">53.09</span><span class="precisao">53.08767</span></td>
+            <td class="num" style="background-color: rgba(255, 255, 0, 0);">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td>
+            <td class="num" style="background-color: rgba(64, 64, 255, 0);">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td>
+            <td class="num" style="background-color: rgba(255, 140, 0, 0.074);"> <span class="resumo">7.4</span><span class="precisao">7.411</span>%</td>
+            <td class="num" style="background-color: rgba(0, 128, 0, 0.147);"> <span class="resumo">14.7</span><span class="precisao">14.728</span>%</td>
+            <td class="num" style="background-color: rgba(255, 64, 64, 0);">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep"> <span class="resumo">7.4</span><span class="precisao">7.411</span>%</td><td class="num posrep"> <span class="resumo">14.7</span><span class="precisao">14.728</span>%</td><td class="num posrep"> <span class="resumo">60.9</span><span class="precisao">60.887</span>%</td><td class="num posrep"> <span class="resumo">14.8</span><span class="precisao">14.814</span>%</td><td class="num posrep"> <span class="resumo">2.1</span><span class="precisao">2.074</span>%</td><td class="num posrep"> <span class="resumo">0.1</span><span class="precisao">0.086</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td>
+        </tr><tr>
+            <td class="quali"></td>
+            <td class="pos"></td>
+            <td class="escudo"><img src="http://oraculo.wederson.com/inglaterra/imagem/sunderland.png"></td>
+            <td class="timenome">Sunderland</td>
+            <td class="num pts"><span class="resumo">51.73</span><span class="precisao">51.73028</span></td>
+            <td class="num" style="background-color: rgba(255, 255, 0, 0);">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td>
+            <td class="num" style="background-color: rgba(64, 64, 255, 0);">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td>
+            <td class="num" style="background-color: rgba(255, 140, 0, 0.042);"> <span class="resumo">4.2</span><span class="precisao">4.210</span>%</td>
+            <td class="num" style="background-color: rgba(0, 128, 0, 0.09);"> <span class="resumo">8.9</span><span class="precisao">8.851</span>%</td>
+            <td class="num" style="background-color: rgba(255, 64, 64, 0);">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep"> <span class="resumo">4.2</span><span class="precisao">4.210</span>%</td><td class="num posrep"> <span class="resumo">8.9</span><span class="precisao">8.851</span>%</td><td class="num posrep"> <span class="resumo">2.7</span><span class="precisao">2.665</span>%</td><td class="num posrep"> <span class="resumo">13.8</span><span class="precisao">13.811</span>%</td><td class="num posrep"> <span class="resumo">48.6</span><span class="precisao">48.613</span>%</td><td class="num posrep"> <span class="resumo">21.9</span><span class="precisao">21.850</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td>
+        </tr><tr>
+            <td class="quali"></td>
+            <td class="pos"></td>
+            <td class="escudo"><img src="http://oraculo.wederson.com/inglaterra/imagem/fulham.png"></td>
+            <td class="timenome">Fulham</td>
+            <td class="num pts"><span class="resumo">50.42</span><span class="precisao">50.41812</span></td>
+            <td class="num" style="background-color: rgba(255, 255, 0, 0);">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td>
+            <td class="num" style="background-color: rgba(64, 64, 255, 0);">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td>
+            <td class="num" style="background-color: rgba(255, 140, 0, 0);">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td>
+            <td class="num" style="background-color: rgba(0, 128, 0, 0);">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td>
+            <td class="num" style="background-color: rgba(255, 64, 64, 0);">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep"> <span class="resumo">0.0</span><span class="precisao">0.015</span>%</td><td class="num posrep"> <span class="resumo">21.6</span><span class="precisao">21.608</span>%</td><td class="num posrep"> <span class="resumo">15.2</span><span class="precisao">15.244</span>%</td><td class="num posrep"> <span class="resumo">10.4</span><span class="precisao">10.394</span>%</td><td class="num posrep"> <span class="resumo">43.5</span><span class="precisao">43.455</span>%</td><td class="num posrep"> <span class="resumo">9.3</span><span class="precisao">9.284</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td>
+        </tr><tr>
+            <td class="quali"></td>
+            <td class="pos"></td>
+            <td class="escudo"><img src="http://oraculo.wederson.com/inglaterra/imagem/newcastle.png"></td>
+            <td class="timenome">Newcastle</td>
+            <td class="num pts"><span class="resumo">50.33</span><span class="precisao">50.33346</span></td>
+            <td class="num" style="background-color: rgba(255, 255, 0, 0);">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td>
+            <td class="num" style="background-color: rgba(64, 64, 255, 0);">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td>
+            <td class="num" style="background-color: rgba(255, 140, 0, 0);">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td>
+            <td class="num" style="background-color: rgba(0, 128, 0, 0);">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td>
+            <td class="num" style="background-color: rgba(255, 64, 64, 0);">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep"> <span class="resumo">8.6</span><span class="precisao">8.616</span>%</td><td class="num posrep"> <span class="resumo">23.3</span><span class="precisao">23.300</span>%</td><td class="num posrep"> <span class="resumo">20.5</span><span class="precisao">20.528</span>%</td><td class="num posrep"> <span class="resumo">20.8</span><span class="precisao">20.842</span>%</td><td class="num posrep"> <span class="resumo">22.4</span><span class="precisao">22.381</span>%</td><td class="num posrep"> <span class="resumo">4.3</span><span class="precisao">4.333</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td>
+        </tr><tr>
+            <td class="quali"></td>
+            <td class="pos"></td>
+            <td class="escudo"><img src="http://oraculo.wederson.com/inglaterra/imagem/everton.png"></td>
+            <td class="timenome">Everton</td>
+            <td class="num pts"><span class="resumo">50.29</span><span class="precisao">50.28645</span></td>
+            <td class="num" style="background-color: rgba(255, 255, 0, 0);">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td>
+            <td class="num" style="background-color: rgba(64, 64, 255, 0);">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td>
+            <td class="num" style="background-color: rgba(255, 140, 0, 0);">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td>
+            <td class="num" style="background-color: rgba(0, 128, 0, 0);">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td>
+            <td class="num" style="background-color: rgba(255, 64, 64, 0);">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep"> <span class="resumo">0.9</span><span class="precisao">0.852</span>%</td><td class="num posrep"> <span class="resumo">18.3</span><span class="precisao">18.253</span>%</td><td class="num posrep"> <span class="resumo">13.5</span><span class="precisao">13.463</span>%</td><td class="num posrep"> <span class="resumo">37.6</span><span class="precisao">37.603</span>%</td><td class="num posrep"> <span class="resumo">25.3</span><span class="precisao">25.304</span>%</td><td class="num posrep"> <span class="resumo">4.5</span><span class="precisao">4.525</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td>
+        </tr><tr>
+            <td class="quali"></td>
+            <td class="pos"></td>
+            <td class="escudo"><img src="http://oraculo.wederson.com/inglaterra/imagem/leeds.png"></td>
+            <td class="timenome">Leeds United</td>
+            <td class="num pts"><span class="resumo">47.71</span><span class="precisao">47.70635</span></td>
+            <td class="num" style="background-color: rgba(255, 255, 0, 0);">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td>
+            <td class="num" style="background-color: rgba(64, 64, 255, 0);">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td>
+            <td class="num" style="background-color: rgba(255, 140, 0, 0);">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td>
+            <td class="num" style="background-color: rgba(0, 128, 0, 0);">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td>
+            <td class="num" style="background-color: rgba(255, 64, 64, 0);">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep"> <span class="resumo">0.1</span><span class="precisao">0.057</span>%</td><td class="num posrep"> <span class="resumo">9.2</span><span class="precisao">9.225</span>%</td><td class="num posrep"> <span class="resumo">8.9</span><span class="precisao">8.860</span>%</td><td class="num posrep"> <span class="resumo">61.8</span><span class="precisao">61.809</span>%</td><td class="num posrep"> <span class="resumo">20.0</span><span class="precisao">20.049</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td>
+        </tr><tr>
+            <td class="quali"></td>
+            <td class="pos"></td>
+            <td class="escudo"><img src="http://oraculo.wederson.com/inglaterra/imagem/crystal.png"></td>
+            <td class="timenome">Crystal Palace</td>
+            <td class="num pts"><span class="resumo">46.17</span><span class="precisao">46.17481</span></td>
+            <td class="num" style="background-color: rgba(255, 255, 0, 0);">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td>
+            <td class="num" style="background-color: rgba(64, 64, 255, 0);">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td>
+            <td class="num" style="background-color: rgba(255, 140, 0, 0);">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td>
+            <td class="num" style="background-color: rgba(0, 128, 0, 0);">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td>
+            <td class="num" style="background-color: rgba(255, 64, 64, 0);">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep"> <span class="resumo">20.0</span><span class="precisao">20.049</span>%</td><td class="num posrep"> <span class="resumo">53.2</span><span class="precisao">53.178</span>%</td><td class="num posrep"> <span class="resumo">26.8</span><span class="precisao">26.773</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td>
+        </tr><tr>
+            <td class="quali"></td>
+            <td class="pos"></td>
+            <td class="escudo"><img src="http://oraculo.wederson.com/inglaterra/imagem/nottingham.png"></td>
+            <td class="timenome">Nottingham</td>
+            <td class="num pts"><span class="resumo">44.40</span><span class="precisao">44.39747</span></td>
+            <td class="num" style="background-color: rgba(255, 255, 0, 0);">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td>
+            <td class="num" style="background-color: rgba(64, 64, 255, 0);">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td>
+            <td class="num" style="background-color: rgba(255, 140, 0, 0);">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td>
+            <td class="num" style="background-color: rgba(0, 128, 0, 0);">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td>
+            <td class="num" style="background-color: rgba(255, 64, 64, 0);">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep"> <span class="resumo">26.8</span><span class="precisao">26.773</span>%</td><td class="num posrep"> <span class="resumo">73.2</span><span class="precisao">73.227</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td>
+        </tr><tr>
+            <td class="quali"></td>
+            <td class="pos"></td>
+            <td class="escudo"><img src="http://oraculo.wederson.com/inglaterra/imagem/tottenham.png"></td>
+            <td class="timenome">Tottenham</td>
+            <td class="num pts"><span class="resumo">39.46</span><span class="precisao">39.45883</span></td>
+            <td class="num" style="background-color: rgba(255, 255, 0, 0);">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td>
+            <td class="num" style="background-color: rgba(64, 64, 255, 0);">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td>
+            <td class="num" style="background-color: rgba(255, 140, 0, 0);">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td>
+            <td class="num" style="background-color: rgba(0, 128, 0, 0);">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td>
+            <td class="num" style="background-color: rgba(255, 64, 64, 0.226);"> <span class="resumo">22.6</span><span class="precisao">22.617</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep"> <span class="resumo">77.4</span><span class="precisao">77.383</span>%</td><td class="num posrep"> <span class="resumo">22.6</span><span class="precisao">22.617</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td>
+        </tr><tr>
+            <td class="quali"></td>
+            <td class="pos"></td>
+            <td class="escudo"><img src="http://oraculo.wederson.com/inglaterra/imagem/westham.png"></td>
+            <td class="timenome">West Ham</td>
+            <td class="num pts"><span class="resumo">38.13</span><span class="precisao">38.13156</span></td>
+            <td class="num" style="background-color: rgba(255, 255, 0, 0);">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td>
+            <td class="num" style="background-color: rgba(64, 64, 255, 0);">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td>
+            <td class="num" style="background-color: rgba(255, 140, 0, 0);">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td>
+            <td class="num" style="background-color: rgba(0, 128, 0, 0);">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td>
+            <td class="num" style="background-color: rgba(255, 64, 64, 0.774);"> <span class="resumo">77.4</span><span class="precisao">77.383</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep"> <span class="resumo">22.6</span><span class="precisao">22.617</span>%</td><td class="num posrep"> <span class="resumo">77.4</span><span class="precisao">77.383</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td>
+        </tr><tr>
+            <td class="quali"></td>
+            <td class="pos"></td>
+            <td class="escudo"><img src="http://oraculo.wederson.com/inglaterra/imagem/burnley.png"></td>
+            <td class="timenome">Burnley</td>
+            <td class="num pts"><span class="resumo">21.82</span><span class="precisao">21.81972</span></td>
+            <td class="num" style="background-color: rgba(255, 255, 0, 0);">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td>
+            <td class="num" style="background-color: rgba(64, 64, 255, 0);">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td>
+            <td class="num" style="background-color: rgba(255, 140, 0, 0);">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td>
+            <td class="num" style="background-color: rgba(0, 128, 0, 0);">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td>
+            <td class="num" style="background-color: rgb(255, 64, 64);">✓ <span class="resumo">100.0</span><span class="precisao">100.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep"> <span class="resumo">45.4</span><span class="precisao">45.440</span>%</td><td class="num posrep"> <span class="resumo">54.6</span><span class="precisao">54.560</span>%</td>
+        </tr><tr>
+            <td class="quali"></td>
+            <td class="pos"></td>
+            <td class="escudo"><img src="http://oraculo.wederson.com/inglaterra/imagem/wolves.png"></td>
+            <td class="timenome">Wolves</td>
+            <td class="num pts"><span class="resumo">20.91</span><span class="precisao">20.90854</span></td>
+            <td class="num" style="background-color: rgba(255, 255, 0, 0);">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td>
+            <td class="num" style="background-color: rgba(64, 64, 255, 0);">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td>
+            <td class="num" style="background-color: rgba(255, 140, 0, 0);">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td>
+            <td class="num" style="background-color: rgba(0, 128, 0, 0);">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td>
+            <td class="num" style="background-color: rgb(255, 64, 64);">✓ <span class="resumo">100.0</span><span class="precisao">100.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep">✘ <span class="resumo">0.0</span><span class="precisao">0.000</span>%</td><td class="num posrep"> <span class="resumo">54.6</span><span class="precisao">54.560</span>%</td><td class="num posrep"> <span class="resumo">45.4</span><span class="precisao">45.440</span>%</td>
+        </tr></tbody>
+    </table>
+
+    <link rel="stylesheet" href="../../estilodetabela.css?v=2025-08-11_084905">
+    <object id="classificacaoatual" type="text/html" data="std.html" style="width:1000px;height:580px;display:inline-flex;"></object>
+
+    <div id="graficospi" style="min-width:600px;height:700px;display:inline-flex;">
+        <script>
+            document.addEventListener('DOMContentLoaded', function () {
+                Highcharts.chart('graficospi', {
+                    chart: {
+                        type: 'scatter',
+                        zoomType: 'xy'
+                    },
+                    title: {
+                        text: `${equipe[0][0]}: Força relativa na liga`
+                                },
+                    subtitle: {
+                        text: 'Dados de gols esperados (xG) para calibrar o modelo.'
+                    },
+                    xAxis: {
+                        title: {
+                            text: 'Força ofensiva'
+                        },
+                        //min: 0,
+                        //max: 3,
+                        tickInterval: 0.5,  // Define marcações a cada 0.2
+                        labels: {
+                            format: '{value:.1f}'  // Mostra apenas uma casa decimal
+                        }
+                    },
+                    yAxis: {
+                        title: {
+                            text: 'Fragilidade defensiva'
+                        },
+                        //min: 0,
+                        //max: 3,
+                        tickInterval: 0.5,  // Define marcações a cada 0.2
+                        labels: {
+                            format: '{value:.1f}'  // Mostra apenas uma casa decimal
+                        },
+                        reversed: true // Inverte a direção do eixo Y
+                    },
+                    legend: {
+                        enabled: true
+                    },
+                    series: [{
+                        name: equipe[1][0],
+                        data: [[equipe[1][2].a, equipe[1][2].d]],
+                        marker: {
+                            symbol: `url(${equipe[1][1]})`, // Substitua pela URL da sua imagem
+                            width: 20,
+                            height: 20
+                        }
+                    }, {
+                        name: equipe[2][0],
+                        data: [[equipe[2][2].a, equipe[2][2].d]],
+                        marker: {
+                            symbol: `url(${equipe[2][1]})`, // Substitua pela URL da sua imagem
+                            width: 20,
+                            height: 20
+                        }
+                    },{
+                        name: equipe[3][0],
+                        data: [[equipe[3][2].a, equipe[3][2].d]],
+                        marker: {
+                            symbol: `url(${equipe[3][1]})`, // Substitua pela URL da sua imagem
+                            width: 20,
+                            height: 20
+                        }
+                    },{
+                        name: equipe[4][0],
+                        data: [[equipe[4][2].a, equipe[4][2].d]],
+                        marker: {
+                            symbol: `url(${equipe[4][1]})`, // Substitua pela URL da sua imagem
+                            width: 20,
+                            height: 20
+                        }
+                    },{
+                        name: equipe[5][0],
+                        data: [[equipe[5][2].a, equipe[5][2].d]],
+                        marker: {
+                            symbol: `url(${equipe[5][1]})`, // Substitua pela URL da sua imagem
+                            width: 20,
+                            height: 20
+                        }
+                    },{
+                        name: equipe[6][0],
+                        data: [[equipe[6][2].a, equipe[6][2].d]],
+                        marker: {
+                            symbol: `url(${equipe[6][1]})`, // Substitua pela URL da sua imagem
+                            width: 20,
+                            height: 20
+                        }
+                    },{
+                        name: equipe[7][0],
+                        data: [[equipe[7][2].a, equipe[7][2].d]],
+                        marker: {
+                            symbol: `url(${equipe[7][1]})`, // Substitua pela URL da sua imagem
+                            width: 20,
+                            height: 20
+                        }
+                    },{
+                        name: equipe[8][0],
+                        data: [[equipe[8][2].a, equipe[8][2].d]],
+                        marker: {
+                            symbol: `url(${equipe[8][1]})`, // Substitua pela URL da sua imagem
+                            width: 20,
+                            height: 20
+                        }
+                    },{
+                        name: equipe[9][0],
+                        data: [[equipe[9][2].a, equipe[9][2].d]],
+                        marker: {
+                            symbol: `url(${equipe[9][1]})`, // Substitua pela URL da sua imagem
+                            width: 20,
+                            height: 20
+                        }
+                    },{
+                        name: equipe[10][0],
+                        data: [[equipe[10][2].a, equipe[10][2].d]],
+                        marker: {
+                            symbol: `url(${equipe[10][1]})`, // Substitua pela URL da sua imagem
+                            width: 20,
+                            height: 20
+                        }
+                    },{
+                        name: equipe[11][0],
+                        data: [[equipe[11][2].a, equipe[11][2].d]],
+                        marker: {
+                            symbol: `url(${equipe[11][1]})`, // Substitua pela URL da sua imagem
+                            width: 20,
+                            height: 20
+                        }
+                    }, {
+                        name: equipe[12][0],
+                        data: [[equipe[12][2].a, equipe[12][2].d]],
+                        marker: {
+                            symbol: `url(${equipe[12][1]})`, // Substitua pela URL da sua imagem
+                            width: 20,
+                            height: 20
+                        }
+                    },{
+                        name: equipe[13][0],
+                        data: [[equipe[13][2].a, equipe[13][2].d]],
+                        marker: {
+                            symbol: `url(${equipe[13][1]})`, // Substitua pela URL da sua imagem
+                            width: 20,
+                            height: 20
+                        }
+                    },{
+                        name: equipe[14][0],
+                        data: [[equipe[14][2].a, equipe[14][2].d]],
+                        marker: {
+                            symbol: `url(${equipe[14][1]})`, // Substitua pela URL da sua imagem
+                            width: 20,
+                            height: 20
+                        }
+                    },{
+                        name: equipe[15][0],
+                        data: [[equipe[15][2].a, equipe[15][2].d]],
+                        marker: {
+                            symbol: `url(${equipe[15][1]})`, // Substitua pela URL da sua imagem
+                            width: 20,
+                            height: 20
+                        }
+                    },{
+                        name: equipe[16][0],
+                        data: [[equipe[16][2].a, equipe[16][2].d]],
+                        marker: {
+                            symbol: `url(${equipe[16][1]})`, // Substitua pela URL da sua imagem
+                            width: 20,
+                            height: 20
+                        }
+                    },{
+                        name: equipe[17][0],
+                        data: [[equipe[17][2].a, equipe[17][2].d]],
+                        marker: {
+                            symbol: `url(${equipe[17][1]})`, // Substitua pela URL da sua imagem
+                            width: 20,
+                            height: 20
+                        }
+                    },{
+                        name: equipe[18][0],
+                        data: [[equipe[18][2].a, equipe[18][2].d]],
+                        marker: {
+                            symbol: `url(${equipe[18][1]})`, // Substitua pela URL da sua imagem
+                            width: 20,
+                            height: 20
+                        }
+                    },{
+                        name: equipe[19][0],
+                        data: [[equipe[19][2].a, equipe[19][2].d]],
+                        marker: {
+                            symbol: `url(${equipe[19][1]})`, // Substitua pela URL da sua imagem
+                            width: 20,
+                            height: 20
+                        }
+                    },{
+                        name: equipe[20][0],
+                        data: [[equipe[20][2].a, equipe[20][2].d]],
+                        marker: {
+                            symbol: `url(${equipe[20][1]})`, // Substitua pela URL da sua imagem
+                            width: 20,
+                            height: 20
+                        }
+                    }],
+                    credits: {
+                        enabled: true,
+                        text: "Fonte: Footy Stats",
+                        href: "https://footystats.org/england/premier-league/xg"
+                    }
+                });
+            });
+        </script>      
+    </div>
+
+</body>
+</html>
